@@ -1,16 +1,68 @@
-## Hi there 👋
+# 👋 Olá, eu sou Vitor Xavier
 
-<!--
-**Vitor-Sergio/Vitor-Sergio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Desenvolvimento Web apaixonado por tecnologia e programação.
 
-Here are some ideas to get you started:
+Atualmente estou focado em aprender e desenvolver projetos utilizando JavaScript, Node.js e tecnologias voltadas para desenvolvimento web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+* 📚 Estudando Desenvolvimento Web
+* ⚙️ Aprendendo JavaScript e Node.js
+* 🌱 Evoluindo em Git e GitHub
+* 🎯 Buscando minha primeira oportunidade na área de tecnologia
+* 📍 Brasil
+
+## 🛠️ Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,git,github,vscode" />
+</p>
+
+## 📂 Projetos
+
+### 🍔 Sistema de Pedidos para Lanchonete
+
+Aplicação desenvolvida em JavaScript para gerenciamento de pedidos via terminal.
+
+**Funcionalidades:**
+
+* Visualização do cardápio
+* Adição de itens ao carrinho
+* Remoção de itens
+* Cálculo do valor total
+* Finalização de pedidos
+
+🔗 Repositório:
+https://github.com/Vitor-Sergio/projeto-lanchonete
+
+## 📊 Estatísticas do GitHub
+
+<p>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vitor-Sergio&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
+
+<p>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vitor-Sergio&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+## 🎯 Objetivos para 2026
+
+* Criar mais projetos em JavaScript
+* Aprender React
+* Aprender banco de dados
+* Desenvolver aplicações completas
+* Conseguir minha primeira oportunidade como desenvolvedor
+
+## 📫 Contato
+
+<a href="https://www.linkedin.com/in/vitor-sergio-8025193b6">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Vitor-Sergio">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+---
+
+⭐ Sempre buscando aprender algo novo e evoluir como desenvolvedor.
